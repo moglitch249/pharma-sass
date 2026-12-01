@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Composer
+/vendor/
+
+# Logs
+/storage/logs/
+*.log
+
+# Uploads
+/storage/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
